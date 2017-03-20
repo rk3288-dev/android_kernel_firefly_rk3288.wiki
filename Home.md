@@ -2,6 +2,8 @@
 
 ```sh
 export ARCH=arm
+
+# arm-linux-androideabi-4.9 is not compatible with PIE
 export CROSS_COMPILE=arm-eabi-
 export PATH=$PATH:/path/to/your/arm/arm-eabi-4.8/bin
 
